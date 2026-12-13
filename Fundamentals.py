@@ -61,16 +61,31 @@
 
 # Write a program to calculate simple interest.
 
-name = "Ritesh"
-print(name)
+# name = "Ritesh"
+# print(name)
 
-Query1 = str(input("Tell What Do You Want : "))
-print(Query1)
+# Query1 = str(input("Tell What Do You Want : "))
+# print(Query1)
 
-P = float(input("Enter a Principle Amount: "))
-R = float(input("Enter Rate : ")) 
-T = float(input("Enter Duration"))
+# P = float(input("Enter a Principle Amount: "))
+# R = float(input("Enter Rate : ")) 
+# T = float(input("Enter Duration"))
 
-SI = (P * R * T )/ 100
+# SI = (P * R * T )/ 100
 
-print(SI)
+# print(SI)
+
+
+# Problem 5: Temperature Converter
+
+# Write a program to convert Celsius temperature into Fahrenheit.
+
+name = "ritesh "
+print( name )
+
+query = (input("Tell me what you want  : "))
+print (query)
+Temperature = float(input("enter temperature in celcius : "))
+
+Farhrenheit = (Temperature * 9/5) + 32
+print (Farhrenheit)
