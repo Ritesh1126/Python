@@ -13,6 +13,7 @@
 # print ("welcome" ,name)
 
 # # ##problem statements
+## Problem 1 : Personal Introduction
 # # # Write a Python program that displays your personal information.
 
 # # # Requirements:
@@ -34,19 +35,42 @@
 # print("I love ", branch)
 # print(city , " Is Great city")
 
+# Problem 2: Addition of Two Numbers
+
 # # Write a program that takes two numbers from the user and displays their sum.
+
 # number1 = int(input("Enter a no.1 : "))
 # number2 = int(input("Enter a no.2 : "))
 
 # sum = number1 + number2
 # print(sum)
 
+# Problem 3: Student Marks Calculator
+
 # Write a program that accepts marks of three subjects from the user and calculates the total and average marks.
-sub1 = int(input("enter a sub1 marks :"))
-sub2 = int(input("enter a sub2 marks :"))
-sub3 = int(input("enter a sub3 marks :"))
-sum = sub1 + sub2 + sub3
-avg = (sub1 + sub2 + sub3)/3
-print(sum , avg )
+
+# sub1 = int(input("enter a sub1 marks :"))
+# sub2 = int(input("enter a sub2 marks :"))
+# sub3 = int(input("enter a sub3 marks :"))
+# sum = sub1 + sub2 + sub3
+# avg = (sub1 + sub2 + sub3)/3
+# print(sum , avg )
 
 
+# Problem 4: Simple Interest Calculator
+
+# Write a program to calculate simple interest.
+
+name = "Ritesh"
+print(name)
+
+Query1 = str(input("Tell What Do You Want : "))
+print(Query1)
+
+P = float(input("Enter a Principle Amount: "))
+R = float(input("Enter Rate : ")) 
+T = float(input("Enter Duration"))
+
+SI = (P * R * T )/ 100
+
+print(SI)
