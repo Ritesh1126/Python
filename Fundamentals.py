@@ -97,12 +97,36 @@
 # - Area = Length × Width
 # - Perimeter = 2 × (Length + Width)
 
-length = float(input("enter a length - "))
-width = float(input("Enter a width - "))
+# length = float(input("enter a length - "))
+# width = float(input("Enter a width - "))
 
-Area = length * width
-perimeter = 2*( length + width)
+# Area = length * width
+# perimeter = 2*( length + width)
 
-print(Area)
-print(perimeter)
+# print(Area)
+# print(perimeter)
     
+# Problem 7: Shopping Bill Calculator
+
+# Imagine you are shopping in a supermarket.
+
+# Write a program that accepts:
+# - Product name
+# - Product price
+# - Quantity
+# Calculate and display the total bill.
+
+
+Store = "Welcome To RomanStore"
+print (Store)
+
+customer = "Hello Plz Bill this Product"
+print(customer)
+
+Product_name = str(input("Product_name : "))
+Product_price = float(input("Product_price : "))
+Quantity = float(input("Quantity : "))
+
+Total_Bill = Product_price * Quantity
+
+print(Total_Bill)
