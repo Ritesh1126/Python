@@ -34,9 +34,17 @@
 # print("I love ", branch)
 # print(city , " Is Great city")
 
-# Write a program that takes two numbers from the user and displays their sum.
-number1 = int(input("Enter a no.1 : "))
-number2 = int(input("Enter a no.2 : "))
+# # Write a program that takes two numbers from the user and displays their sum.
+# number1 = int(input("Enter a no.1 : "))
+# number2 = int(input("Enter a no.2 : "))
 
-sum = number1 + number2
-print(sum)
+# sum = number1 + number2
+# print(sum)
+
+# Write a program that accepts marks of three subjects from the user and calculates the total and average marks.
+num1 = int(input("enter a num1 :"))
+num2 = int(input("enter a num2 :"))
+
+sum = num1 + num2
+avg = (num1 + num2)/2
+print(sum , avg )
