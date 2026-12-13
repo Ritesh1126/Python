@@ -42,9 +42,11 @@
 # print(sum)
 
 # Write a program that accepts marks of three subjects from the user and calculates the total and average marks.
-num1 = int(input("enter a num1 :"))
-num2 = int(input("enter a num2 :"))
-
-sum = num1 + num2
-avg = (num1 + num2)/2
+sub1 = int(input("enter a sub1 marks :"))
+sub2 = int(input("enter a sub2 marks :"))
+sub3 = int(input("enter a sub3 marks :"))
+sum = sub1 + sub2 + sub3
+avg = (sub1 + sub2 + sub3)/3
 print(sum , avg )
+
+
