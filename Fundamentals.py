@@ -131,5 +131,19 @@
 
 # print(Total_Bill)
 
-tool = "calclator"
+# Problem 8: Age Calculator
+
+# Write a program that asks the user for their birth year and calculates their approximate age.
+
+tool = "Age calculator"
+Current_Year = 2026
+Birth_Year = (int(input("Enter Your Birth Year: ")))
+print(Birth_Year)
+
+Age_Calculator = Current_Year - Birth_Year
+
+print(Age_Calculator)
+Actual_Age = ("Your Actual Age Is ", Age_Calculator)
+
+
 
